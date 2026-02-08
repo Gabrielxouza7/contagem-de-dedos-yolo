@@ -1,0 +1,28 @@
+# --- Segurança ---
+.env
+
+# --- Ambientes Virtuais ---
+venv/
+.venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# --- YOLO e Pesos ---
+*.onnx
+runs/
+yolov8n.pt
+
+# --- Dataset e Dados ---
+FINGERS-*/
+datasets/
+*.zip
+fingers-*/
+
+# --- IDEs e Sistema ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
