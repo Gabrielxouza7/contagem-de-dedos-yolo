@@ -33,7 +33,7 @@ Este projeto roda local no Linux. Foi utilizada uma instalação customizada do 
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/Gabrielxouza7/contagem-de-dedos-yolo.git](https://github.com/Gabrielxouza7/contagem-de-dedos-yolo.git)
+    git clone [https://github.com/Gabrielxouza7/detector-de-dedos.git](https://github.com/Gabrielxouza7/detector-de-dedos.git)
     cd contagem-de-dedos-yolo
     ```
 
